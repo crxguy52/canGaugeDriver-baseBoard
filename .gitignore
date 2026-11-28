@@ -1,3 +1,4 @@
 _*
 *.bak
 tmp/
+*-backups
