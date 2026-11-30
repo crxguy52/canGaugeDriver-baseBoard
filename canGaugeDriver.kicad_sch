@@ -28026,6 +28026,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R19")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -28161,7 +28165,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "12ef1dbf-e7a4-46b5-a65a-db2f9398cf5d")
 		(property "Reference" "R24"
 			(at 265.938 149.098 0)
@@ -28229,6 +28233,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R24")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -28345,7 +28353,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "17f3edfd-7771-4d2b-808f-7efe6e012adf")
 		(property "Reference" "R26"
 			(at 281.432 149.098 0)
@@ -28413,6 +28421,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R26")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -28495,6 +28507,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R9")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -28574,6 +28590,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R14")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -28737,6 +28757,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "C3")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -28819,6 +28843,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R18")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -28898,6 +28926,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R12")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -29062,6 +29094,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R17")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -29865,6 +29901,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R2")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -29944,6 +29984,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R10")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -30181,6 +30225,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R7")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -30262,6 +30310,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "C6")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -30601,7 +30653,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "9ed507b1-8eb9-4fa4-9b6a-b2b14dab031a")
 		(property "Reference" "R27"
 			(at 289.052 149.098 0)
@@ -30669,6 +30721,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R27")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -30829,6 +30885,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R21")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -30911,6 +30971,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R16")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -30924,7 +30988,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "afe1febc-2c41-42a7-95eb-1edf3c5e5798")
 		(property "Reference" "R22"
 			(at 246.38 148.844 0)
@@ -30992,6 +31056,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R22")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -31165,7 +31233,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "bb3918ce-0697-4fe8-8b89-9e2bcff62bff")
 		(property "Reference" "R29"
 			(at 366.268 149.352 0)
@@ -31233,6 +31301,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R29")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -31470,6 +31542,13 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R20")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(field
+							(name "Value")
+							(value "0")
+						)
+					)
 				)
 			)
 		)
@@ -31549,6 +31628,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R11")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -31630,6 +31713,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "C4")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -31643,7 +31730,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "c8cad970-8a03-4648-9750-5c46307ce866")
 		(property "Reference" "R28"
 			(at 296.672 149.098 0)
@@ -31711,6 +31798,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R28")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -31792,6 +31883,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "C2")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -32281,7 +32376,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "dd2d2df4-1499-4ff5-bf76-983a057392b4")
 		(property "Reference" "R25"
 			(at 273.812 149.098 0)
@@ -32349,6 +32444,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R25")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -32428,6 +32527,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R13")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -32747,7 +32850,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "f2bccb69-a28b-448c-a536-09b5fc9d949c")
 		(property "Reference" "R31"
 			(at 381.762 149.098 0)
@@ -32815,6 +32918,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "R31")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -33053,6 +33160,10 @@
 				(path "/53705195-86fb-46bf-a563-00a6cdeeae38"
 					(reference "C5")
 					(unit 1)
+					(variant
+						(name "canGaugeDriver")
+						(dnp yes)
+					)
 				)
 			)
 		)

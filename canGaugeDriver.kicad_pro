@@ -695,7 +695,11 @@
       }
     ],
     "used_designators": "#PWR1-11,#PWR13-14,C1-8,DB1,H1-4,J1-3,J5,J9,JP1-3,R1-31,U1-2",
-    "variants": []
+    "variants": [
+      {
+        "name": "canGaugeDriver"
+      }
+    ]
   },
   "sheets": [
     [
